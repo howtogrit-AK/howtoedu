@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>하우투교육 - 배움의 새로운 기준</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Noto Sans KR) -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+        .hero-bg {
+            /* 교육과 미래 기술이 융합된 느낌의 배경 이미지 */
+            background-image: linear-gradient(rgba(30, 58, 138, 0.85), rgba(30, 58, 138, 0.75)), url('https://images.unsplash.com/photo-1509062522246-3755977927d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 1. Header & Navigation -->
+    <header class="fixed w-full bg-white/95 backdrop-blur-sm shadow-md z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="flex items-center space-x-2 group">
+                <div class="w-8 h-8 bg-blue-700 rounded-lg flex items-center justify-center text-white font-bold group-hover:bg-blue-600 transition">H</div>
+                <span class="text-2xl font-bold text-blue-900 tracking-tight">하우투교육</span>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#ceo" class="text-gray-600 hover:text-blue-700 font-medium transition text-sm lg:text-base">CEO 인사말</a>
+                <a href="#products" class="text-gray-600 hover:text-blue-700 font-medium transition text-sm lg:text-base">교육 과정</a>
+                <a href="#about" class="text-gray-600 hover:text-blue-700 font-medium transition text-sm lg:text-base">비전</a>
+                <a href="#services" class="text-gray-600 hover:text-blue-700 font-medium transition text-sm lg:text-base">운영 방식</a>
+                <a href="#contact" class="px-5 py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition shadow-md text-sm lg:text-base font-bold">문의하기</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-gray-600 focus:outline-none hover:text-blue-700 transition">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <a href="#ceo" class="block py-3 px-6 hover:bg-blue-50 text-gray-600 border-b border-gray-100">CEO 인사말</a>
+            <a href="#products" class="block py-3 px-6 hover:bg-blue-50 text-gray-600 border-b border-gray-100">교육 과정</a>
+            <a href="#about" class="block py-3 px-6 hover:bg-blue-50 text-gray-600 border-b border-gray-100">비전</a>
+            <a href="#services" class="block py-3 px-6 hover:bg-blue-50 text-gray-600 border-b border-gray-100">운영 방식</a>
+            <a href="#contact" class="block py-3 px-6 hover:bg-blue-50 text-blue-600 font-bold bg-blue-50">문의하기</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg h-screen flex items-center justify-center text-center px-4 pt-16">
+        <div class="max-w-4xl text-white">
+            <div class="inline-block px-4 py-1 border border-blue-300 rounded-full text-blue-200 text-sm font-semibold mb-6 tracking-widest uppercase animate-fade-in-up">The Future of AI Education</div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight drop-shadow-lg">
+                상상을 현실로 만드는<br>
+                <span class="text-blue-300">AI 크리에이터 양성소</span>
+            </h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-200 max-w-2xl mx-auto font-light leading-relaxed">
+                하우투교육은 영상 제작부터 마케팅까지,<br> 
+                생성형 AI 기술을 활용한 실무 중심의 혁신적인 교육을 제공합니다.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#products" class="px-8 py-4 bg-blue-500 hover:bg-blue-600 rounded-lg font-bold text-white transition shadow-lg transform hover:-translate-y-1">과정 자세히 보기</a>
+                <a href="#contact" class="px-8 py-4 bg-white text-blue-900 hover:bg-gray-100 rounded-lg font-bold transition shadow-lg transform hover:-translate-y-1">교육 상담 신청</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Section: CEO Introduction -->
+    <section id="ceo" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-5/12">
+                    <div class="relative group">
+                        <!-- Decorative Frame -->
+                        <div class="absolute -inset-4 border-2 border-blue-100 rounded-2xl transform translate-x-4 translate-y-4 transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
+                        <div class="absolute inset-0 bg-blue-600 rounded-2xl opacity-0 group-hover:opacity-10 transition duration-500"></div>
+                        <!-- CEO Image: Reverted to URL for reliability. Replace src with '이애경.jpg' if file is in same folder -->
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="이애경 대표님" 
+                             class="relative rounded-2xl shadow-2xl w-full h-auto z-10"
+                             onerror="this.src='https://via.placeholder.com/800x1000?text=CEO+Image+Not+Found'">
+                    </div>
+                </div>
+                <div class="md:w-7/12">
+                    <div class="inline-block px-3 py-1 bg-blue-100 text-blue-800 text-sm font-bold rounded-full mb-6">CEO MESSAGE</div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-8 leading-snug">
+                        "AI 기술과 교육의 만남,<br>
+                        <span class="text-blue-600">새로운 창작의 시대</span>를 엽니다."
+                    </h2>
+                    <div class="space-y-6 text-gray-600 text-lg leading-relaxed">
+                        <p>
+                            안녕하십니까, 하우투교육 대표이사 <strong>이애경</strong>입니다.
+                        </p>
+                        <p>
+                            지금 우리는 AI가 상상을 현실로 만드는 기적 같은 시대에 살고 있습니다. 이제 누구나 아이디어만 있다면 멋진 영상과 광고를 만들 수 있습니다.
+                        </p>
+                        <p>
+                            하우투교육은 <strong>AI 영상제작</strong>과 <strong>AI 광고제작</strong> 교육을 통해 여러분이 단순한 소비자가 아닌, 세상을 움직이는 크리에이터가 될 수 있도록 돕겠습니다.
+                        </p>
+                        <p>
+                            온라인 강의의 편리함과 집체교육의 현장감을 결합하여, 실무에서 즉시 통하는 살아있는 지식을 전해드리겠습니다. 여러분의 성장을 돕는 가장 든든한 파트너가 되겠습니다.
+                        </p>
+                    </div>
+                    <div class="mt-10 pt-8 border-t border-gray-100 flex items-center justify-between max-w-md">
+                        <div>
+                            <p class="text-sm text-gray-500 mb-1">하우투교육 대표이사</p>
+                            <p class="text-xl font-bold text-gray-900">이 애 경</p>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Signature_sample.svg/1200px-Signature_sample.svg.png" alt="Signature" class="h-12 opacity-50">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Section: Product Introduction -->
+    <section id="products" class="py-24 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <span class="text-blue-600 font-bold tracking-wider text-sm">OUR CURRICULUM</span>
+                <h2 class="text-4xl font-bold text-gray-900 mt-2 mb-4">대표 교육 과정</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">최신 생성형 AI 트렌드를 반영하여 실무에 최적화된 하우투교육만의 차별화된 커리큘럼을 소개합니다.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Product 1: AI Video -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group flex flex-col h-full">
+                    <div class="h-56 relative overflow-hidden bg-gray-100">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition z-10"></div>
+                        <!-- Image: Professional Camera / Video Production Set -->
+                        <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="AI 영상제작 교육" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                             onerror="this.src='https://via.placeholder.com/800x600?text=AI+Video+Class'">
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <span class="px-2 py-1 bg-red-100 text-red-600 text-xs font-bold rounded">HOT</span>
+                            <span class="text-sm text-gray-500">영상 제작 마스터</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition">AI 영상제작 교육</h3>
+                        <p class="text-gray-600 mb-6 flex-grow leading-relaxed">
+                            Sora, Runway 등 최신 생성형 AI 툴을 활용하여 기획, 스크립트, 영상 생성, 편집까지! 비전공자도 고퀄리티 영상을 제작하는 실무 과정입니다.
+                        </p>
+                        <button class="w-full py-3 border-2 border-blue-600 text-blue-600 font-bold rounded-lg hover:bg-blue-600 hover:text-white transition duration-300">
+                            상세 커리큘럼 보기
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2: AI Ads -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group flex flex-col h-full">
+                    <div class="h-56 relative overflow-hidden bg-gray-100">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="AI 광고제작" 
+                             class="w-full h-full object-contain group-hover:scale-105 transition duration-700"
+                             onerror="this.src='https://via.placeholder.com/800x600?text=Product+Image'">
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <span class="px-2 py-1 bg-blue-100 text-blue-600 text-xs font-bold rounded">BEST</span>
+                            <span class="text-sm text-gray-500">디지털 마케팅</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition">AI 광고제작</h3>
+                        <p class="text-gray-600 mb-6 flex-grow leading-relaxed">
+                            카피라이팅부터 이미지 생성, 숏폼 제작까지 AI로 완성합니다. 제작 비용은 90% 낮추고 광고 효율은 극대화하는 노하우를 전수합니다.
+                        </p>
+                        <button class="w-full py-3 border-2 border-blue-600 text-blue-600 font-bold rounded-lg hover:bg-blue-600 hover:text-white transition duration-300">
+                            상세 커리큘럼 보기
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3: Hybrid Education -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group flex flex-col h-full">
+                    <div class="h-56 relative overflow-hidden bg-gray-100">
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="온라인 & 집체교육" 
+                             class="w-full h-full object-contain group-hover:scale-105 transition duration-700"
+                             onerror="this.src='https://via.placeholder.com/800x600?text=Product+Image'">
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <span class="px-2 py-1 bg-green-100 text-green-600 text-xs font-bold rounded">HYBRID</span>
+                            <span class="text-sm text-gray-500">기업/관공서 연수</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition">온라인 & 집체교육</h3>
+                        <p class="text-gray-600 mb-6 flex-grow leading-relaxed">
+                            언제 어디서나 접속 가능한 온라인 VOD와 집중도 높은 오프라인 집체교육을 결합하여, 학습 효과를 극대화하는 최적의 로드맵을 설계합니다.
+                        </p>
+                        <button class="w-full py-3 border-2 border-blue-600 text-blue-600 font-bold rounded-lg hover:bg-blue-600 hover:text-white transition duration-300">
+                            교육 문의하기
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Vision & Mission (Refined Design) -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">하우투교육의 핵심 가치</h2>
+                <div class="w-16 h-1 bg-blue-600 mx-auto rounded"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 lg:gap-16 items-stretch">
+                <!-- Vision Card -->
+                <div class="bg-white p-10 rounded-3xl shadow-lg border border-gray-100 hover:border-blue-200 hover:-translate-y-2 transition duration-300 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 bg-blue-50 rounded-full flex items-center justify-center mb-8 text-blue-600 text-3xl shadow-inner">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">VISION</h3>
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        "대한민국을 넘어 <span class="text-blue-600 font-semibold">글로벌 AI 교육의 표준</span>이 된다."
+                    </p>
+                    <p class="text-gray-500 mt-4 text-sm">
+                        모든 세대가 기술 장벽 없이<br>창작의 즐거움을 누리는 세상을 만듭니다.
+                    </p>
+                </div>
+
+                <!-- Mission Card -->
+                <div class="bg-white p-10 rounded-3xl shadow-lg border border-gray-100 hover:border-blue-200 hover:-translate-y-2 transition duration-300 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 bg-blue-50 rounded-full flex items-center justify-center mb-8 text-blue-600 text-3xl shadow-inner">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">MISSION</h3>
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        "실용적인 지식으로 <span class="text-blue-600 font-semibold">개인의 잠재력</span>을 깨우다."
+                    </p>
+                    <p class="text-gray-500 mt-4 text-sm">
+                        이론에 그치지 않고 현장에서<br>즉시 활용 가능한 교육 솔루션을 제공합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Key Services (Operating Mode) -->
+    <section id="services" class="py-24 bg-gray-900 text-white relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#4b5563 1px, transparent 1px); background-size: 30px 30px;"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">맞춤형 교육 운영 방식</h2>
+                    <p class="text-gray-400 max-w-xl">고객사의 환경과 니즈에 맞춰 가장 효과적인 학습 방식을 제안합니다.</p>
+                </div>
+                <a href="#contact" class="hidden md:inline-block text-blue-400 hover:text-blue-300 font-medium mt-4 md:mt-0">
+                    전체 서비스 문의하기 <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-gray-800 p-8 rounded-2xl hover:bg-gray-750 border border-gray-700 hover:border-blue-500 transition duration-300 group">
+                    <div class="text-blue-500 text-4xl mb-6 group-hover:scale-110 transition duration-300 transform origin-left">
+                        <i class="fas fa-building-user"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">기업 집체교육</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        기업 연수원 및 강의장에서 진행되는 오프라인 교육입니다. 강사와의 직접적인 소통과 팀 프로젝트를 통해 조직 결속력을 다집니다.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-gray-800 p-8 rounded-2xl hover:bg-gray-750 border border-gray-700 hover:border-blue-500 transition duration-300 group">
+                    <div class="text-blue-500 text-4xl mb-6 group-hover:scale-110 transition duration-300 transform origin-left">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">온라인 VOD 클래스</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        시공간 제약 없는 고화질 온라인 강의입니다. 반복 학습이 가능하며, 실습 파일과 강의 노트를 평생 소장할 수 있습니다.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-gray-800 p-8 rounded-2xl hover:bg-gray-750 border border-gray-700 hover:border-blue-500 transition duration-300 group">
+                    <div class="text-blue-500 text-4xl mb-6 group-hover:scale-110 transition duration-300 transform origin-left">
+                        <i class="fas fa-photo-film"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-white">1:1 제작 실습 코칭</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        전문가와 함께 실제 결과물을 만드는 워크숍입니다. 영상 기획부터 편집까지 전 과정을 밀착 코칭하여 완성도를 높입니다.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center md:hidden">
+                <a href="#contact" class="text-blue-400 hover:text-blue-300 font-medium">
+                    전체 서비스 문의하기 <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="bg-blue-900 rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+                <!-- Contact Info -->
+                <div class="md:w-1/2 p-12 lg:p-16 text-white flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-6">교육 문의하기</h2>
+                        <p class="text-blue-200 mb-10 leading-relaxed">
+                            우리 회사에 딱 맞는 AI 교육이 필요하신가요?<br>
+                            문의를 남겨주시면 교육 전문 컨설턴트가 24시간 내에 답변드립니다.
+                        </p>
+                        <div class="space-y-8">
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fas fa-map-marker-alt text-blue-400 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg">주소</h4>
+                                    <p class="text-blue-200 text-sm mt-1">서울특별시 강남구 테헤란로 123, 하우투빌딩 5층</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fas fa-phone text-blue-400 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg">전화</h4>
+                                    <p class="text-blue-200 text-sm mt-1">02-1234-5678</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fas fa-envelope text-blue-400 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg">이메일</h4>
+                                    <p class="text-blue-200 text-sm mt-1">contact@howtoedu.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-12 flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-600 transition text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-600 transition text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-600 transition text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="md:w-1/2 bg-white p-12 lg:p-16">
+                    <form id="contactForm">
+                        <div class="mb-6">
+                            <label for="name" class="block text-sm font-bold mb-2 text-gray-700">이름 / 회사명</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition" placeholder="홍길동 / (주)하우투" required>
+                        </div>
+                        <div class="mb-6">
+                            <label for="email" class="block text-sm font-bold mb-2 text-gray-700">이메일</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition" placeholder="example@email.com" required>
+                        </div>
+                        <div class="mb-8">
+                            <label for="message" class="block text-sm font-bold mb-2 text-gray-700">문의 내용</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition" placeholder="관심 있는 교육 과정이나 문의사항을 적어주세요." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white font-bold py-4 rounded-lg hover:bg-blue-700 transition shadow-lg transform hover:-translate-y-1 flex justify-center items-center">
+                            <span>문의하기</span>
+                            <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 border-t border-gray-200 text-gray-500 py-12">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="text-center md:text-left mb-4 md:mb-0">
+                <span class="text-2xl font-bold text-gray-800">하우투교육</span>
+                <p class="text-sm mt-2">© 2026 How-To Education. All rights reserved.</p>
+                <p class="text-xs mt-1">사업자등록번호: 123-45-67890 | 대표: 이애경</p>
+            </div>
+            <div class="flex space-x-6 text-sm font-medium">
+                <a href="#" class="hover:text-blue-600 transition">이용약관</a>
+                <a href="#" class="hover:text-blue-600 transition">개인정보처리방침</a>
+                <a href="#" class="hover:text-blue-600 transition">오시는 길</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Toast (Hidden by default) -->
+    <div id="toast" class="fixed bottom-5 right-5 bg-blue-600 text-white px-6 py-4 rounded-lg shadow-2xl transform translate-y-20 opacity-0 transition-all duration-300 flex items-center z-50">
+        <i class="fas fa-check-circle mr-3 text-xl"></i>
+        <div>
+            <h4 class="font-bold">문의가 접수되었습니다!</h4>
+            <p class="text-sm text-blue-100">담당자가 확인 후 빠르게 연락드리겠습니다.</p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Contact Form Handling
+        const contactForm = document.getElementById('contactForm');
+        const toast = document.getElementById('toast');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Simulate form submission
+            const btn = contactForm.querySelector('button');
+            const btnText = btn.querySelector('span');
+            const originalText = btnText.innerText;
+            
+            btnText.innerText = '전송 중...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                // Reset Form
+                contactForm.reset();
+                btnText.innerText = originalText;
+                btn.disabled = false;
+
+                // Show Toast
+                toast.classList.remove('translate-y-20', 'opacity-0');
+                
+                // Hide Toast after 3 seconds
+                setTimeout(() => {
+                    toast.classList.add('translate-y-20', 'opacity-0');
+                }, 3000);
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
